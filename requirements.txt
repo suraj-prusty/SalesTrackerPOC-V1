@@ -1,0 +1,10 @@
+pandas
+openai==1.97.1
+streamlit
+plotly
+tabulate
+langchain
+langchain-community
+langchain-openai
+aiosmtplib
+scikit-learn

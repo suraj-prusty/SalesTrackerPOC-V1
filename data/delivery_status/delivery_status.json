@@ -1,0 +1,13 @@
+{
+  "Arnav Bhatia": { "car": "Swift", "status": "RTO Registration Pending", "expected_delivery": "2025-09-10" },
+  "Isha Kulkarni": { "car": "Baleno", "status": "Insurance Completed", "expected_delivery": "2025-09-05" },
+  "Kabir Menon": { "car": "Ertiga", "status": "Payment Received", "expected_delivery": "2025-09-12" },
+  "Tanya Malhotra": { "car": "Brezza", "status": "Vehicle in Transit", "expected_delivery": "2025-09-20" },
+  "Rohan Chatterjee": { "car": "Grand Vitara", "status": "Loan Processing", "expected_delivery": "2025-09-25" },
+  "Simran Kaur": { "car": "Dzire", "status": "Pre-Delivery Inspection", "expected_delivery": "2025-09-08" },
+  "Aditya Joshi": { "car": "Ignis", "status": "Awaiting Customer Documents", "expected_delivery": "2025-09-15" },
+  "Nisha Pillai": { "car": "WagonR", "status": "Ready for Delivery", "expected_delivery": "2025-09-03" },
+  "Devendra Rao": { "car": "Jimny", "status": "RTO Registration Done", "expected_delivery": "2025-09-09" },
+  "Shreya Mukherjee": { "car": "Ciaz", "status": "Vehicle Allocated", "expected_delivery": "2025-09-18" },
+  "Kunal Kapoor": { "car": "Fronx", "status": "Payment Pending", "expected_delivery": "2025-09-22" }
+}

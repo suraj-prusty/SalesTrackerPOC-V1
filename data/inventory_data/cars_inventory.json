@@ -1,0 +1,92 @@
+{
+  "Alto": { 
+    "variants": ["Alto LXI", "Alto VXI"], 
+    "available_colors": ["Red", "White", "Silver"], 
+    "stock": 8, 
+    "waiting_period": "Immediate" 
+  },
+  "Baleno": { 
+    "variants": ["Baleno Sigma", "Baleno Delta", "Baleno Zeta"], 
+    "available_colors": ["Blue", "Grey", "Black"], 
+    "stock": 5, 
+    "waiting_period": "2 weeks" 
+  },
+  "Brezza": { 
+    "variants": ["Brezza LXi", "Brezza VXi", "Brezza ZXi"], 
+    "available_colors": ["White", "Red", "Orange"], 
+    "stock": 0, 
+    "waiting_period": "4 weeks" 
+  },
+  "Celerio": { 
+    "variants": ["Celerio LXI", "Celerio VXI AMT"], 
+    "available_colors": ["Silver", "Grey"], 
+    "stock": 3, 
+    "waiting_period": "1 week" 
+  },
+  "Ciaz": { 
+    "variants": ["Ciaz Delta", "Ciaz Zeta", "Ciaz Alpha"], 
+    "available_colors": ["Brown", "White", "Black"], 
+    "stock": 6, 
+    "waiting_period": "Immediate" 
+  },
+  "Dzire": { 
+    "variants": ["Dzire LXi", "Dzire VXi", "Dzire ZXi AMT"], 
+    "available_colors": ["Blue", "Silver", "White"], 
+    "stock": 4, 
+    "waiting_period": "2 weeks" 
+  },
+  "Ertiga": { 
+    "variants": ["Ertiga VXi", "Ertiga ZXi Plus"], 
+    "available_colors": ["Grey", "White"], 
+    "stock": 2, 
+    "waiting_period": "3 weeks" 
+  },
+  "Fronx": { 
+    "variants": ["Fronx Sigma", "Fronx Delta", "Fronx Alpha Turbo"], 
+    "available_colors": ["Red", "Blue", "Black"], 
+    "stock": 7, 
+    "waiting_period": "Immediate" 
+  },
+  "Grand Vitara": { 
+    "variants": ["Grand Vitara Sigma", "Grand Vitara Alpha+", "Grand Vitara Hybrid"], 
+    "available_colors": ["Green", "White", "Silver"], 
+    "stock": 0, 
+    "waiting_period": "5 weeks" 
+  },
+  "Ignis": { 
+    "variants": ["Ignis Sigma", "Ignis Delta", "Ignis Alpha"], 
+    "available_colors": ["Orange", "Blue"], 
+    "stock": 9, 
+    "waiting_period": "Immediate" 
+  },
+  "Invicto": { 
+    "variants": ["Invicto Zeta Plus", "Invicto Alpha"], 
+    "available_colors": ["Black", "White"], 
+    "stock": 1, 
+    "waiting_period": "6 weeks" 
+  },
+  "Jimny": { 
+    "variants": ["Jimny Zeta", "Jimny Alpha"], 
+    "available_colors": ["Yellow", "Green", "White"], 
+    "stock": 3, 
+    "waiting_period": "2 weeks" 
+  },
+  "Spresso": { 
+    "variants": ["S-Presso LXI", "S-Presso VXI"], 
+    "available_colors": ["Blue", "Red", "Silver"], 
+    "stock": 5, 
+    "waiting_period": "Immediate" 
+  },
+  "Swift": { 
+    "variants": ["Swift LXi", "Swift VXi", "Swift ZXi", "Swift ZXi Plus"], 
+    "available_colors": ["Red", "Blue", "White", "Black"], 
+    "stock": 10, 
+    "waiting_period": "Immediate" 
+  },
+  "WagonR": { 
+    "variants": ["WagonR LXI", "WagonR VXI", "WagonR ZXI"], 
+    "available_colors": ["Silver", "Grey", "Blue"], 
+    "stock": 12, 
+    "waiting_period": "Immediate" 
+  }
+}

@@ -1,0 +1,1082 @@
+{
+    "Alto": {
+        "Monday": {
+            "10:00": "blocked",
+            "11:00": "blocked",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Tuesday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "blocked",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Wednesday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "blocked",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "blocked"
+        },
+        "Thursday": {
+            "10:00": "available",
+            "11:00": "blocked",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "blocked",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Friday": {
+            "10:00": "blocked",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Saturday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "blocked",
+            "15:00": "available",
+            "16:00": "blocked",
+            "17:00": "available"
+        },
+        "Sunday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "blocked",
+            "13:00": "blocked",
+            "14:00": "available",
+            "15:00": "blocked",
+            "16:00": "blocked",
+            "17:00": "available"
+        }
+    },
+    "Baleno": {
+        "Monday": {
+            "10:00": "blocked",
+            "11:00": "available",
+            "12:00": "blocked",
+            "13:00": "blocked",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Tuesday": {
+            "10:00": "blocked",
+            "11:00": "available",
+            "12:00": "blocked",
+            "13:00": "blocked",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Wednesday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "blocked",
+            "13:00": "available",
+            "14:00": "blocked",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "blocked"
+        },
+        "Thursday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "blocked",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "blocked"
+        },
+        "Friday": {
+            "10:00": "available",
+            "11:00": "blocked",
+            "12:00": "blocked",
+            "13:00": "available",
+            "14:00": "blocked",
+            "15:00": "available",
+            "16:00": "blocked",
+            "17:00": "available"
+        },
+        "Saturday": {
+            "10:00": "blocked",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Sunday": {
+            "10:00": "blocked",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        }
+    },
+    "Brezza": {
+        "Monday": {
+            "10:00": "blocked",
+            "11:00": "blocked",
+            "12:00": "blocked",
+            "13:00": "available",
+            "14:00": "blocked",
+            "15:00": "available",
+            "16:00": "blocked",
+            "17:00": "available"
+        },
+        "Tuesday": {
+            "10:00": "blocked",
+            "11:00": "blocked",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "blocked",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Wednesday": {
+            "10:00": "blocked",
+            "11:00": "available",
+            "12:00": "blocked",
+            "13:00": "blocked",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "blocked"
+        },
+        "Thursday": {
+            "10:00": "blocked",
+            "11:00": "blocked",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "blocked",
+            "15:00": "available",
+            "16:00": "blocked",
+            "17:00": "blocked"
+        },
+        "Friday": {
+            "10:00": "blocked",
+            "11:00": "available",
+            "12:00": "blocked",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "blocked",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Saturday": {
+            "10:00": "blocked",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "blocked",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Sunday": {
+            "10:00": "available",
+            "11:00": "blocked",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        }
+    },
+    "Celerio": {
+        "Monday": {
+            "10:00": "available",
+            "11:00": "blocked",
+            "12:00": "blocked",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "blocked",
+            "17:00": "blocked"
+        },
+        "Tuesday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "blocked",
+            "14:00": "blocked",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Wednesday": {
+            "10:00": "available",
+            "11:00": "blocked",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "blocked",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Thursday": {
+            "10:00": "available",
+            "11:00": "blocked",
+            "12:00": "blocked",
+            "13:00": "available",
+            "14:00": "blocked",
+            "15:00": "blocked",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Friday": {
+            "10:00": "blocked",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "blocked",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Saturday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "blocked",
+            "17:00": "available"
+        },
+        "Sunday": {
+            "10:00": "available",
+            "11:00": "blocked",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "blocked",
+            "15:00": "blocked",
+            "16:00": "blocked",
+            "17:00": "available"
+        }
+    },
+    "Ciaz": {
+        "Monday": {
+            "10:00": "blocked",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "blocked",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Tuesday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "blocked",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "blocked"
+        },
+        "Wednesday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "blocked",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Thursday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "blocked"
+        },
+        "Friday": {
+            "10:00": "blocked",
+            "11:00": "blocked",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "blocked",
+            "15:00": "available",
+            "16:00": "blocked",
+            "17:00": "available"
+        },
+        "Saturday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "blocked",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Sunday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "blocked",
+            "13:00": "blocked",
+            "14:00": "available",
+            "15:00": "blocked",
+            "16:00": "blocked",
+            "17:00": "available"
+        }
+    },
+    "Dzire": {
+        "Monday": {
+            "10:00": "blocked",
+            "11:00": "available",
+            "12:00": "blocked",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "blocked"
+        },
+        "Tuesday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Wednesday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "blocked",
+            "13:00": "blocked",
+            "14:00": "blocked",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "blocked"
+        },
+        "Thursday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "blocked",
+            "13:00": "blocked",
+            "14:00": "available",
+            "15:00": "blocked",
+            "16:00": "blocked",
+            "17:00": "available"
+        },
+        "Friday": {
+            "10:00": "available",
+            "11:00": "blocked",
+            "12:00": "available",
+            "13:00": "blocked",
+            "14:00": "blocked",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "blocked"
+        },
+        "Saturday": {
+            "10:00": "available",
+            "11:00": "blocked",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Sunday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "blocked",
+            "16:00": "blocked",
+            "17:00": "available"
+        }
+    },
+    "Ertiga": {
+        "Monday": {
+            "10:00": "blocked",
+            "11:00": "available",
+            "12:00": "blocked",
+            "13:00": "available",
+            "14:00": "blocked",
+            "15:00": "blocked",
+            "16:00": "blocked",
+            "17:00": "available"
+        },
+        "Tuesday": {
+            "10:00": "blocked",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "blocked",
+            "16:00": "blocked",
+            "17:00": "blocked"
+        },
+        "Wednesday": {
+            "10:00": "available",
+            "11:00": "blocked",
+            "12:00": "blocked",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "blocked",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Thursday": {
+            "10:00": "available",
+            "11:00": "blocked",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "blocked",
+            "15:00": "available",
+            "16:00": "blocked",
+            "17:00": "blocked"
+        },
+        "Friday": {
+            "10:00": "available",
+            "11:00": "blocked",
+            "12:00": "available",
+            "13:00": "blocked",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Saturday": {
+            "10:00": "available",
+            "11:00": "blocked",
+            "12:00": "blocked",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Sunday": {
+            "10:00": "blocked",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        }
+    },
+    "Fronx": {
+        "Monday": {
+            "10:00": "available",
+            "11:00": "blocked",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "blocked",
+            "16:00": "available",
+            "17:00": "blocked"
+        },
+        "Tuesday": {
+            "10:00": "available",
+            "11:00": "blocked",
+            "12:00": "blocked",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Wednesday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "blocked",
+            "15:00": "available",
+            "16:00": "blocked",
+            "17:00": "available"
+        },
+        "Thursday": {
+            "10:00": "available",
+            "11:00": "blocked",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "blocked"
+        },
+        "Friday": {
+            "10:00": "blocked",
+            "11:00": "blocked",
+            "12:00": "available",
+            "13:00": "blocked",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "blocked"
+        },
+        "Saturday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "blocked",
+            "15:00": "blocked",
+            "16:00": "blocked",
+            "17:00": "blocked"
+        },
+        "Sunday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "blocked",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        }
+    },
+    "Grand Vitara": {
+        "Monday": {
+            "10:00": "blocked",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "blocked",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Tuesday": {
+            "10:00": "blocked",
+            "11:00": "available",
+            "12:00": "blocked",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "blocked",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Wednesday": {
+            "10:00": "blocked",
+            "11:00": "available",
+            "12:00": "blocked",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "blocked",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Thursday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Friday": {
+            "10:00": "blocked",
+            "11:00": "blocked",
+            "12:00": "available",
+            "13:00": "blocked",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "blocked"
+        },
+        "Saturday": {
+            "10:00": "blocked",
+            "11:00": "available",
+            "12:00": "blocked",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Sunday": {
+            "10:00": "blocked",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "blocked",
+            "14:00": "blocked",
+            "15:00": "available",
+            "16:00": "blocked",
+            "17:00": "available"
+        }
+    },
+    "Ignis": {
+        "Monday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "blocked",
+            "14:00": "available",
+            "15:00": "blocked",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Tuesday": {
+            "10:00": "blocked",
+            "11:00": "blocked",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "blocked",
+            "17:00": "blocked"
+        },
+        "Wednesday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "blocked",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "blocked",
+            "16:00": "available",
+            "17:00": "blocked"
+        },
+        "Thursday": {
+            "10:00": "available",
+            "11:00": "blocked",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "blocked",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Friday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Saturday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "blocked",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "blocked",
+            "17:00": "blocked"
+        },
+        "Sunday": {
+            "10:00": "blocked",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        }
+    },
+    "Invicto": {
+        "Monday": {
+            "10:00": "blocked",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "blocked",
+            "16:00": "blocked",
+            "17:00": "available"
+        },
+        "Tuesday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "blocked",
+            "17:00": "blocked"
+        },
+        "Wednesday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "blocked"
+        },
+        "Thursday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "blocked",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "blocked"
+        },
+        "Friday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "blocked",
+            "13:00": "blocked",
+            "14:00": "blocked",
+            "15:00": "available",
+            "16:00": "blocked",
+            "17:00": "available"
+        },
+        "Saturday": {
+            "10:00": "available",
+            "11:00": "blocked",
+            "12:00": "blocked",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "blocked",
+            "17:00": "available"
+        },
+        "Sunday": {
+            "10:00": "blocked",
+            "11:00": "blocked",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "blocked",
+            "16:00": "available",
+            "17:00": "available"
+        }
+    },
+    "Jimny": {
+        "Monday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Tuesday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "blocked",
+            "15:00": "available",
+            "16:00": "blocked",
+            "17:00": "blocked"
+        },
+        "Wednesday": {
+            "10:00": "blocked",
+            "11:00": "blocked",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "blocked",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Thursday": {
+            "10:00": "blocked",
+            "11:00": "available",
+            "12:00": "blocked",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "blocked",
+            "17:00": "available"
+        },
+        "Friday": {
+            "10:00": "blocked",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "blocked",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Saturday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "blocked",
+            "13:00": "available",
+            "14:00": "blocked",
+            "15:00": "blocked",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Sunday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "blocked"
+        }
+    },
+    "Spresso": {
+        "Monday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "blocked",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Tuesday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "blocked",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Wednesday": {
+            "10:00": "available",
+            "11:00": "blocked",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "blocked",
+            "15:00": "available",
+            "16:00": "blocked",
+            "17:00": "available"
+        },
+        "Thursday": {
+            "10:00": "blocked",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "blocked",
+            "15:00": "blocked",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Friday": {
+            "10:00": "blocked",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "blocked",
+            "16:00": "available",
+            "17:00": "blocked"
+        },
+        "Saturday": {
+            "10:00": "blocked",
+            "11:00": "blocked",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "blocked",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Sunday": {
+            "10:00": "available",
+            "11:00": "blocked",
+            "12:00": "blocked",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "blocked"
+        }
+    },
+    "Swift": {
+        "Monday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "blocked"
+        },
+        "Tuesday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "blocked",
+            "13:00": "blocked",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Wednesday": {
+            "10:00": "available",
+            "11:00": "blocked",
+            "12:00": "available",
+            "13:00": "blocked",
+            "14:00": "blocked",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Thursday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "blocked",
+            "14:00": "blocked",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Friday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "blocked",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Saturday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "blocked",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "blocked",
+            "17:00": "available"
+        },
+        "Sunday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        }
+    },
+    "WagonR": {
+        "Monday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "blocked",
+            "15:00": "blocked",
+            "16:00": "blocked",
+            "17:00": "available"
+        },
+        "Tuesday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "blocked",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Wednesday": {
+            "10:00": "blocked",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Thursday": {
+            "10:00": "blocked",
+            "11:00": "blocked",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "blocked",
+            "15:00": "blocked",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Friday": {
+            "10:00": "blocked",
+            "11:00": "available",
+            "12:00": "blocked",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Saturday": {
+            "10:00": "available",
+            "11:00": "available",
+            "12:00": "available",
+            "13:00": "available",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        },
+        "Sunday": {
+            "10:00": "available",
+            "11:00": "blocked",
+            "12:00": "available",
+            "13:00": "blocked",
+            "14:00": "available",
+            "15:00": "available",
+            "16:00": "available",
+            "17:00": "available"
+        }
+    }
+}

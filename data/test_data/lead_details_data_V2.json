@@ -1,0 +1,173 @@
+{
+  "Sneha Iyer": {
+    "lead_summary": [
+      {"action": "Visited Maruti Suzuki website to explore Swift", "date": "2025-07-01"},
+      {"action": "Browsed Swift variants and used EMI calculator", "date": "2025-07-02"},
+      {"action": "Downloaded brochure for Swift ZXi+", "date": "2025-07-03"},
+      {"action": "Checked exchange offers for old vehicle", "date": "2025-07-04"},
+      {"action": "Booked test drive for Swift ZXi+", "date": "2025-07-05"},
+      {"action": "Test drive completed at Andheri dealership", "date": "2025-07-06"},
+      {"action": "Discussed finance and down payment options", "date": "2025-07-07"},
+      {"action": "Considering insurance and accessories add-ons", "date": "2025-07-08"}
+    ],
+    "lead_stage": "Evaluation",
+    "lead_score": 88,
+    "priority": 1,
+    "last_contact": "2025-07-08",
+    "latest_touch_point": "Test drive completed",
+    "next_step": "Call now",
+    "next_action": "Suggest offers"
+  },
+  "Ravi Verma": {
+    "lead_summary": [
+      {"action": "Visited Maruti Suzuki website to explore Brezza", "date": "2025-07-03"},
+      {"action": "Used EMI calculator for Brezza LXi and ZXi", "date": "2025-07-04"},
+      {"action": "Submitted enquiry for test drive via chatbot", "date": "2025-07-05"},
+      {"action": "Received follow-up call from sales team", "date": "2025-07-06"},
+      {"action": "Booked test drive online", "date": "2025-07-07"},
+      {"action": "Test drive scheduled at 4 PM", "date": "2025-07-08"},
+      {"action": "Checked CNG variant comparison", "date": "2025-07-09"},
+      {"action": "Shared PAN and Aadhar for loan pre-approval", "date": "2025-07-10"}
+    ],
+    "lead_stage": "Consideration",
+    "lead_score": 81,
+    "priority": 2,
+    "last_contact": "2025-07-10",
+    "latest_touch_point": "Test drive scheduled",
+    "next_step": "Call 5-7PM",
+    "next_action": "Send EMI options"
+  },
+  "Pooja Sharma": {
+    "lead_summary": [
+      {"action": "Visited Nexa site to explore Baleno", "date": "2025-07-05"},
+      {"action": "Downloaded brochure for Baleno Alpha CVT", "date": "2025-07-06"},
+      {"action": "Contacted support via chatbot for financing options", "date": "2025-07-07"},
+      {"action": "Submitted enquiry form", "date": "2025-07-08"},
+      {"action": "Received WhatsApp brochure & pricing", "date": "2025-07-09"},
+      {"action": "Booked showroom visit online", "date": "2025-07-10"},
+      {"action": "Visited showroom and spoke to rep", "date": "2025-07-11"},
+      {"action": "Requested callback after 8PM", "date": "2025-07-12"}
+    ],
+    "lead_stage": "Interest",
+    "lead_score": 78,
+    "priority": 3,
+    "last_contact": "2025-07-12",
+    "latest_touch_point": "Call back requested",
+    "next_step": "Call 8-10PM",
+    "next_action": "Send brochure"
+  },
+  "Ankit Mehra": {
+    "lead_summary": [
+      {"action": "Viewed WagonR CNG pricing page", "date": "2025-07-02"},
+      {"action": "Compared LXi vs ZXi variants", "date": "2025-07-03"},
+      {"action": "Filled out interest form", "date": "2025-07-04"},
+      {"action": "Received call from sales rep", "date": "2025-07-05"},
+      {"action": "Scheduled test drive for Saturday", "date": "2025-07-06"},
+      {"action": "Visited showroom for test drive", "date": "2025-07-07"},
+      {"action": "Reviewed finance proposal", "date": "2025-07-08"},
+      {"action": "Awaiting feedback from family", "date": "2025-07-09"}
+    ],
+    "lead_stage": "Evaluation",
+    "lead_score": 84,
+    "priority": 2,
+    "last_contact": "2025-07-09",
+    "latest_touch_point": "Visited showroom",
+    "next_step": "Follow up",
+    "next_action": "Schedule test drive"
+  },
+  "Neha Kapoor": {
+    "lead_summary": [
+      {"action": "Checked Alto K10 offers online", "date": "2025-07-01"},
+      {"action": "Called dealership and requested brochure", "date": "2025-07-02"},
+      {"action": "Received WhatsApp link", "date": "2025-07-03"},
+      {"action": "Visited showroom with husband", "date": "2025-07-04"},
+      {"action": "Booked test drive slot", "date": "2025-07-05"},
+      {"action": "Drove Alto K10 VXi CNG", "date": "2025-07-06"},
+      {"action": "Negotiating exchange offer", "date": "2025-07-07"},
+      {"action": "Waiting on loan approval", "date": "2025-07-08"}
+    ],
+    "lead_stage": "Consideration",
+    "lead_score": 90,
+    "priority": 1,
+    "last_contact": "2025-07-08",
+    "latest_touch_point": "Paid booking advance",
+    "next_step": "Call now",
+    "next_action": "Suggest offers"
+  },
+  "Manoj Sinha": {
+    "lead_summary": [
+      {"action": "Explored Ertiga on Maruti site", "date": "2025-07-03"},
+      {"action": "Used finance calculator for Ertiga ZXi+", "date": "2025-07-04"},
+      {"action": "Downloaded brochure", "date": "2025-07-05"},
+      {"action": "Called sales hotline", "date": "2025-07-06"},
+      {"action": "Requested home test drive", "date": "2025-07-07"},
+      {"action": "Home test drive completed", "date": "2025-07-08"},
+      {"action": "Requested second callback", "date": "2025-07-09"},
+      {"action": "Under review by spouse", "date": "2025-07-10"}
+    ],
+    "lead_stage": "Evaluation",
+    "lead_score": 79,
+    "priority": 3,
+    "last_contact": "2025-07-10",
+    "latest_touch_point": "Call back requested",
+    "next_step": "Send a reminder",
+    "next_action": "Send EMI options"
+  },
+  "Divya Menon": {
+    "lead_summary": [
+      {"action": "Explored Fronx features on Nexa app", "date": "2025-07-04"},
+      {"action": "Compared turbo vs non-turbo Fronx variants", "date": "2025-07-05"},
+      {"action": "Submitted interest form", "date": "2025-07-06"},
+      {"action": "Downloaded brochure", "date": "2025-07-07"},
+      {"action": "Test drive scheduled for Friday", "date": "2025-07-08"},
+      {"action": "Test drive completed at Nexa Borivali", "date": "2025-07-09"},
+      {"action": "Shared documents for finance", "date": "2025-07-10"},
+      {"action": "Waiting for approval", "date": "2025-07-11"}
+    ],
+    "lead_stage": "Evaluation",
+    "lead_score": 89,
+    "priority": 1,
+    "last_contact": "2025-07-11",
+    "latest_touch_point": "Test drive completed",
+    "next_step": "Call now",
+    "next_action": "Send comparison links"
+  },
+  "Kunal Joshi": {
+    "lead_summary": [
+      {"action": "Visited Celerio AMT variant page", "date": "2025-07-02"},
+      {"action": "Watched video reviews", "date": "2025-07-03"},
+      {"action": "Submitted call-me-back request", "date": "2025-07-04"},
+      {"action": "Received call from rep", "date": "2025-07-05"},
+      {"action": "Visited showroom and discussed pricing", "date": "2025-07-06"},
+      {"action": "Test drive completed", "date": "2025-07-07"},
+      {"action": "Considering family car alternatives", "date": "2025-07-08"},
+      {"action": "Pending decision after weekend", "date": "2025-07-09"}
+    ],
+    "lead_stage": "Consideration",
+    "lead_score": 75,
+    "priority": 3,
+    "last_contact": "2025-07-09",
+    "latest_touch_point": "Visited showroom",
+    "next_step": "Call 8-10PM",
+    "next_action": "Send brochure"
+  },
+  "Simran Kaur": {
+    "lead_summary": [
+      {"action": "Explored Dzire ZXi+ features", "date": "2025-07-01"},
+      {"action": "Used EMI calculator for Dzire", "date": "2025-07-02"},
+      {"action": "Visited showroom with parents", "date": "2025-07-03"},
+      {"action": "Test drive scheduled for Saturday", "date": "2025-07-04"},
+      {"action": "Drove Dzire and Baleno", "date": "2025-07-05"},
+      {"action": "Loan application submitted", "date": "2025-07-06"},
+      {"action": "Negotiating color & delivery date", "date": "2025-07-07"},
+      {"action": "Confirmed intent to book", "date": "2025-07-08"}
+    ],
+    "lead_stage": "Evaluation",
+    "lead_score": 91,
+    "priority": 1,
+    "last_contact": "2025-07-08",
+    "latest_touch_point": "Test drive completed",
+    "next_step": "Call now",
+    "next_action": "Limited time offers"
+  }
+}

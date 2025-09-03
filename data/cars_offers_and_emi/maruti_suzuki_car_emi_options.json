@@ -1,0 +1,77 @@
+{
+  "Alto": {
+    "option_1": { "tenure_months": 36, "down_payment": "90,000", "interest_rate": "9.0%", "monthly_emi": "14,621" },
+    "option_2": { "tenure_months": 48, "down_payment": "1,20,000", "interest_rate": "9.0%", "monthly_emi": "11,217" },
+    "option_3": { "tenure_months": 60, "down_payment": "60,000", "interest_rate": "9.0%", "monthly_emi": "10,027" }
+  },
+  "Baleno": {
+    "option_1": { "tenure_months": 36, "down_payment": "1,23,000", "interest_rate": "8.8%", "monthly_emi": "19,903" },
+    "option_2": { "tenure_months": 48, "down_payment": "1,64,000", "interest_rate": "8.8%", "monthly_emi": "14,352" },
+    "option_3": { "tenure_months": 60, "down_payment": "82,000", "interest_rate": "8.8%", "monthly_emi": "13,713" }
+  },
+  "Brezza": {
+    "option_1": { "tenure_months": 36, "down_payment": "1,87,500", "interest_rate": "9.0%", "monthly_emi": "28,735" },
+    "option_2": { "tenure_months": 48, "down_payment": "2,50,000", "interest_rate": "9.0%", "monthly_emi": "21,428" },
+    "option_3": { "tenure_months": 60, "down_payment": "1,25,000", "interest_rate": "9.0%", "monthly_emi": "19,158" }
+  },
+  "celerio": {
+    "option_1": { "tenure_months": 36, "down_payment": "1,02,000", "interest_rate": "8.9%", "monthly_emi": "15,203" },
+    "option_2": { "tenure_months": 48, "down_payment": "1,36,000", "interest_rate": "8.9%", "monthly_emi": "11,457" },
+    "option_3": { "tenure_months": 60, "down_payment": "68,000", "interest_rate": "8.9%", "monthly_emi": "10,441" }
+  },
+  "Ciaz": {
+    "option_1": { "tenure_months": 36, "down_payment": "1,75,500", "interest_rate": "9.0%", "monthly_emi": "26,077" },
+    "option_2": { "tenure_months": 48, "down_payment": "2,34,000", "interest_rate": "9.0%", "monthly_emi": "19,428" },
+    "option_3": { "tenure_months": 60, "down_payment": "1,17,000", "interest_rate": "9.0%", "monthly_emi": "17,318" }
+  },
+  "Dzire": {
+    "option_1": { "tenure_months": 36, "down_payment": "1,33,500", "interest_rate": "8.7%", "monthly_emi": "18,612" },
+    "option_2": { "tenure_months": 48, "down_payment": "1,78,000", "interest_rate": "8.7%", "monthly_emi": "14,025" },
+    "option_3": { "tenure_months": 60, "down_payment": "89,000", "interest_rate": "8.7%", "monthly_emi": "12,780" }
+  },
+  "Ertiga": {
+    "option_1": { "tenure_months": 36, "down_payment": "1,98,000", "interest_rate": "9.0%", "monthly_emi": "29,428" },
+    "option_2": { "tenure_months": 48, "down_payment": "2,64,000", "interest_rate": "9.0%", "monthly_emi": "22,043" },
+    "option_3": { "tenure_months": 60, "down_payment": "1,32,000", "interest_rate": "9.0%", "monthly_emi": "19,712" }
+  },
+  "Fronx": {
+    "option_1": { "tenure_months": 36, "down_payment": "1,72,500", "interest_rate": "8.8%", "monthly_emi": "24,901" },
+    "option_2": { "tenure_months": 48, "down_payment": "2,30,000", "interest_rate": "8.8%", "monthly_emi": "18,730" },
+    "option_3": { "tenure_months": 60, "down_payment": "1,15,000", "interest_rate": "8.8%", "monthly_emi": "16,772" }
+  },
+  "Grand Vitara": {
+    "option_1": { "tenure_months": 36, "down_payment": "2,82,000", "interest_rate": "9.0%", "monthly_emi": "40,495" },
+    "option_2": { "tenure_months": 48, "down_payment": "3,76,000", "interest_rate": "9.0%", "monthly_emi": "30,321" },
+    "option_3": { "tenure_months": 60, "down_payment": "1,88,000", "interest_rate": "9.0%", "monthly_emi": "27,108" }
+  },
+  "Ignis": {
+    "option_1": { "tenure_months": 36, "down_payment": "1,11,000", "interest_rate": "8.8%", "monthly_emi": "16,037" },
+    "option_2": { "tenure_months": 48, "down_payment": "1,48,000", "interest_rate": "8.8%", "monthly_emi": "12,056" },
+    "option_3": { "tenure_months": 60, "down_payment": "74,000", "interest_rate": "8.8%", "monthly_emi": "10,792" }
+  },
+  "Invicto": {
+    "option_1": { "tenure_months": 36, "down_payment": "2,98,500", "interest_rate": "9.0%", "monthly_emi": "42,905" },
+    "option_2": { "tenure_months": 48, "down_payment": "3,98,000", "interest_rate": "9.0%", "monthly_emi": "32,098" },
+    "option_3": { "tenure_months": 60, "down_payment": "1,99,000", "interest_rate": "9.0%", "monthly_emi": "28,680" }
+  },
+  "Jimny": {
+    "option_1": { "tenure_months": 36, "down_payment": "2,13,000", "interest_rate": "8.9%", "monthly_emi": "30,621" },
+    "option_2": { "tenure_months": 48, "down_payment": "2,84,000", "interest_rate": "8.9%", "monthly_emi": "23,104" },
+    "option_3": { "tenure_months": 60, "down_payment": "1,42,000", "interest_rate": "8.9%", "monthly_emi": "20,661" }
+  },
+  "Spresso": {
+    "option_1": { "tenure_months": 36, "down_payment": "94,500", "interest_rate": "8.8%", "monthly_emi": "13,639" },
+    "option_2": { "tenure_months": 48, "down_payment": "1,26,000", "interest_rate": "8.8%", "monthly_emi": "10,258" },
+    "option_3": { "tenure_months": 60, "down_payment": "63,000", "interest_rate": "8.8%", "monthly_emi": "9,183" }
+  },
+  "Swift": {
+    "option_1": { "tenure_months": 36, "down_payment": "1,21,500", "interest_rate": "9.0%", "monthly_emi": "17,614" },
+    "option_2": { "tenure_months": 48, "down_payment": "1,62,000", "interest_rate": "9.0%", "monthly_emi": "13,188" },
+    "option_3": { "tenure_months": 60, "down_payment": "81,000", "interest_rate": "9.0%", "monthly_emi": "11,785" }
+  },
+  "WagonR": {
+    "option_1": { "tenure_months": 36, "down_payment": "1,03,500", "interest_rate": "8.7%", "monthly_emi": "15,035" },
+    "option_2": { "tenure_months": 48, "down_payment": "1,38,000", "interest_rate": "8.7%", "monthly_emi": "11,260" },
+    "option_3": { "tenure_months": 60, "down_payment": "69,000", "interest_rate": "8.7%", "monthly_emi": "10,042" }
+  }
+}

@@ -1,0 +1,73 @@
+ID,Name,Lead Stage,Lead Score,Priority,Last Contact,Latest Touch Point,Next Step,Next Action,Age,Gender,Income Range,Mobile,Location,Lead Summary,Email
+1,Sneha Iyer,Evaluation,90,High,2025-08-13,Visited showroom,Send email,Send brochure,46,Female,₹8-12 LPA,+91-8670954009,Kolkata,"2025-07-01: Visited Maruti Suzuki website to explore Swift
+2025-07-02: Browsed Swift variants and used EMI calculator
+2025-07-03: Downloaded brochure for Swift ZXi+
+2025-07-04: Checked exchange offers for old vehicle
+2025-07-05: Booked test drive for Swift ZXi+
+2025-07-06: Test drive completed at Andheri dealership
+2025-07-07: Discussed finance and down payment options
+2025-07-08: Considering insurance and accessories add-ons",sneha.iyer@example.com
+2,Ravi Verma,Consideration,76,Medium,2025-08-13,Test drive scheduled,Send whatsapp,Send EMI options,50,Male,₹3-5 LPA,+91-9882681628,Jaipur,"2025-07-03: Visited Maruti Suzuki website to explore Brezza
+2025-07-04: Used EMI calculator for Brezza LXi and ZXi
+2025-07-05: Submitted enquiry for test drive via chatbot
+2025-07-06: Received follow-up call from sales team
+2025-07-07: Booked test drive online
+2025-07-08: Test drive scheduled at 4 PM
+2025-07-09: Checked CNG variant comparison
+2025-07-10: Shared PAN and Aadhar for loan pre-approval",ravi.verma@example.com
+3,Pooja Sharma,Interest,50,Low,2025-08-13,Visited website,Send email,Send comparison links,58,Female,₹3-5 LPA,+91-9705768717,Hyderabad,"2025-07-05: Visited Nexa site to explore Baleno
+2025-07-06: Downloaded brochure for Baleno Alpha CVT
+2025-07-07: Contacted support via chatbot for financing options
+2025-07-08: Submitted enquiry form
+2025-07-09: Received WhatsApp brochure & pricing
+2025-07-10: Booked showroom visit online
+2025-07-11: Visited showroom and spoke to rep
+2025-07-12: Requested callback after 8PM",pooja.sharma@example.com
+4,Ankit Mehra,Evaluation,67,Low,2025-08-13,Visited showroom,Follow up,Schedule test drive,47,Male,₹8-12 LPA,+91-6110450707,Hyderabad,"2025-07-02: Viewed WagonR CNG pricing page
+2025-07-03: Compared LXi vs ZXi variants
+2025-07-04: Filled out interest form
+2025-07-05: Received call from sales rep
+2025-07-06: Scheduled test drive for Saturday
+2025-07-07: Visited showroom for test drive
+2025-07-08: Reviewed finance proposal
+2025-07-09: Awaiting feedback from family",ankit.mehra@example.com
+5,Neha Kapoor,Consideration,85,High,2025-08-13,Paid booking advance,Call on weekends(4-6PM),Send EMI options,57,Female,₹12-20 LPA,+91-7779876924,Kolkata,"2025-07-01: Checked Alto K10 offers online
+2025-07-02: Called dealership and requested brochure
+2025-07-03: Received WhatsApp link
+2025-07-04: Visited showroom with husband
+2025-07-05: Booked test drive slot
+2025-07-06: Drove Alto K10 VXi CNG
+2025-07-07: Negotiating exchange offer
+2025-07-08: Waiting on loan approval",neha.kapoor@example.com
+6,Manoj Sinha,Evaluation,50,Low,2025-08-13,Scheduled showroom visit,Send email,Suggest offers,38,Male,₹12-20 LPA,+91-7897800817,Chennai,"2025-07-03: Explored Ertiga on Maruti site
+2025-07-04: Used finance calculator for Ertiga ZXi+
+2025-07-05: Downloaded brochure
+2025-07-06: Called sales hotline
+2025-07-07: Requested home test drive
+2025-07-08: Home test drive completed
+2025-07-09: Requested second callback
+2025-07-10: Under review by spouse",manoj.sinha@example.com
+7,Divya Menon,Evaluation,87,High,2025-08-13,Test drive completed,Send whatsapp,Send EMI options,44,Female,₹3-5 LPA,+91-6183233866,Delhi,"2025-07-04: Explored Fronx features on Nexa app
+2025-07-05: Compared turbo vs non-turbo Fronx variants
+2025-07-06: Submitted interest form
+2025-07-07: Downloaded brochure
+2025-07-08: Test drive scheduled for Friday
+2025-07-09: Test drive completed at Nexa Borivali
+2025-07-10: Shared documents for finance
+2025-07-11: Waiting for approval",divya.menon@example.com
+8,Kunal Joshi,Consideration,50,Low,2025-08-13,Visited showroom,Call 4-6PM,Send brochure,47,Male,₹12-20 LPA,+91-6724988848,Jaipur,"2025-07-02: Visited Celerio AMT variant page
+2025-07-03: Watched video reviews
+2025-07-04: Submitted call-me-back request
+2025-07-05: Received call from rep
+2025-07-06: Visited showroom and discussed pricing
+2025-07-07: Test drive completed
+2025-07-08: Considering family car alternatives
+2025-07-09: Pending decision after weekend",kunal.joshi@example.com
+9,Simran Kaur,Evaluation,90,High,2025-08-13,Test drive completed,Call on weekends(5-7),Suggest offers,53,Female,₹12-20 LPA,+91-7242773473,Hyderabad,"2025-07-01: Explored Dzire ZXi+ features
+2025-07-02: Used EMI calculator for Dzire
+2025-07-03: Visited showroom with parents
+2025-07-04: Test drive scheduled for Saturday
+2025-07-05: Drove Dzire and Baleno
+2025-07-06: Loan application submitted
+2025-07-07: Negotiating color & delivery date
+2025-07-08: Confirmed intent to book",simran.kaur@example.com
